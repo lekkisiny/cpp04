@@ -1,7 +1,7 @@
 #include "WrongCat.hpp"
 
 WrongCat::WrongCat() : WrongAnimal(){
-	this->_type = "WrongCat";
+	this->type = "WrongCat";
 	std::cout << "WrongCat default constructor called" << std::endl;
 }
 

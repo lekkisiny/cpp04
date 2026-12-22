@@ -1,7 +1,7 @@
 #include "Cat.hpp"
 
 Cat::Cat() : brain(new Brain()){
-    _type = "Cat";
+    type = "Cat";
     std::cout << "Cat constructor called" << std::endl;
 }
 

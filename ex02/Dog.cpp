@@ -1,7 +1,7 @@
 #include "Dog.hpp"
 
 Dog::Dog() : brain(new Brain()){
-    _type = "Dog";
+    type = "Dog";
     std::cout << "Dog constructor called" << std::endl;
 }
 
