@@ -19,6 +19,10 @@ Animal::~Animal(){
 	std::cout << "Animal: Destructor called" << std::endl;
 }
 
+std::string Animal::getType() const{
+    return _type;
+}
+
 void Animal::makeSound() const{
 	std::cout << "Animal makes an unknown sound." << std::endl;
 }
