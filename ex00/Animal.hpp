@@ -8,15 +8,16 @@
 class Animal {
 
 	protected :
+	
 		std::string _type;
 	
 	public :
 
 		Animal();
-		Animal(Animal &other);
-		Animal &operator=(Animal &other);
-		~Animal();
-
+		Animal(const Animal &other);
+		Animal &operator=(const Animal &other);
+		virtual ~Animal();
+		virtual void makeSound() const;
 };
 
 
